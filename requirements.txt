@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+cryptography
+imagehash
+Pillow
+numpy
+requests
+face_recognition

@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Secure Gallery",
+    "slug": "secure-gallery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a1a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photos to organize and manage them.",
+        "NSFaceIDUsageDescription": "This app uses Face ID for secure app lock."
+      }
+    },
+  "android": {
+      "package": "com.securegallery.app",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ]
+  },
+  "plugins": [
+    "expo-media-library"
+  ],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
